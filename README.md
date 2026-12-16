@@ -6,7 +6,7 @@ A full-stack SaaS platform that enables users to visually create and manage web 
 
 ## Status
 
-Work in progress.
+Work in progress. The live demo is paused, because the free database tier sleeps after a period of inactivity. The code is all here.
 
 ## Tech Stack
 
